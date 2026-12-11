@@ -1,0 +1,46 @@
+offer_id,company_name,job_title,job_description,salary_amount,salary_period,application_fee,interview_required,interview_location,recruiter_email,passport_requested_early,bank_details_requested_early,urgency_detected,website_url,country,posted_date
+TEST001,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST002,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,150,True,COMPANY_OFFICE,hr@example.com,True,False,False,https://example.com,United Kingdom,2026-11-15
+TEST003,,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,,False,False,False,,United Kingdom,2026-11-15
+TEST004,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-12-03
+TEST005,Example Recruitment,Data Analyst,Data analyst vacancy.,15,HOURLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST006,Example Recruitment,Role 1,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST006,Example Recruitment,Role 2,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST006,Example Recruitment,Role 3,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST007,Example Recruitment,Data Analyst,Data analyst vacancy.,-1,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST008,Example Recruitment,Data Analyst,Data analyst vacancy.,0,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST009,Example Recruitment,Data Analyst,Data analyst vacancy.,NaN,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST010,Example Recruitment,Data Analyst,Data analyst vacancy.,inf,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST011,Example Recruitment,Data Analyst,Data analyst vacancy.,abc,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST012,Example Recruitment,Data Analyst,Data analyst vacancy.,,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST013,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,DAILY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST014,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST015,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,-10,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST016,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,NaN,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST017,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,inf,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST018,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,abc,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST019,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST020,Example Recruitment,,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST021,Example Recruitment,Data Analyst,   ,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST022,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,,2026-11-15
+,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST024,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,Yes,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-11-15
+TEST025,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,No,False,False,https://example.com,United Kingdom,2026-11-15
+TEST026,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,1,False,https://example.com,United Kingdom,2026-11-15
+TEST027,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,,https://example.com,United Kingdom,2026-11-15
+TEST028,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,   ,COMPANY_OFFICE,hr@example.com,False,False,abc,https://example.com,United Kingdom,2026-11-15
+TEST029,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2027-01-01
+TEST030,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-02-30
+TEST031,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-13-10
+TEST032,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,15/11/2026
+TEST033,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-1-5
+TEST034,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,
+TEST035,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,   
+TEST036,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,abc
+TEST037,Example Recruitment,,Data analyst vacancy.,-5,YEARLY,-1,Maybe,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-02-30
+TEST038,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2024-02-29
+TEST039,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2025-02-29
+TEST040,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-1-05
+TEST041,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom,2026-01-5
+TEST042,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,True,True,https://example.com,United Kingdom,2026-11-15
+TEST043,Example Recruitment,Data Analyst,Data analyst vacancy.,28000,YEARLY,0,True,COMPANY_OFFICE,hr@example.com,False,False,False,https://example.com,United Kingdom
